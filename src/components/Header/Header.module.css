@@ -1,0 +1,27 @@
+.header{
+    background-color: #000;
+    border-bottom: 0.5rem solid #f44336;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    align-items: center;
+    align-content: space-between;
+}
+.header span{
+    font-size: 2rem;
+    color: #ff0000;
+    font-weight: 500;
+    
+}
+.header nav{
+    margin-right: 1rem;
+
+}
+.header a{
+    text-decoration: none;
+    color: white;
+    padding-inline: 0.80rem;
+}

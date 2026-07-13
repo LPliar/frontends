@@ -1,0 +1,41 @@
+.grid-produtos{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+.card-produto{
+    background:#334155;
+    color:white;
+    border-radius:10px;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.info-produto h3{
+    text-align:center;
+    color:#60a5fa;
+}
+
+.acoes-produto{
+    display:flex;
+    justify-content:space-between;
+}
+
+.btn-editar{
+    background:#2563eb;
+}
+
+.btn-editar:hover{
+    background:#1d4ed8;
+}
+
+.btn-excluir{
+    background:#dc2626;
+}
+
+.btn-excluir:hover{
+    background:#b91c1c;
+}
